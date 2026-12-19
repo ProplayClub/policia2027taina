@@ -1,5 +1,5 @@
-POLÍCIA 2027 — TAINÁ | V26-T01
+POLÍCIA 2027 — TAINÁ | V26-T02
 
 Base J06, identidade vermelha provisória #EF4444. Cabeçalho desktop e recortes mobile originais de André. Abertura individual provisória, sem foto. Calendário 19/12/2026–28/03/2027 (limite provisório); quatro meses na mesma linha, dias de treino brancos, concluídos vermelhos. Sem prescrições ou dados físicos privados. Escalas de desempenho provisórias: barra 15 s, flexões 20, remador 25, corrida 2200 m; aguardam aprovação.
 
-Publicar na raiz de policia2027taina, branch main. Firebase desativado até configuração independente e confirmação do Gmail autorizado. firestore.rules bloqueia todo acesso provisoriamente. Nunca publique backups individuais no GitHub. Não substitua arquivos de André ou Jéssica.
+Publicar na raiz de policia2027taina, branch main. Configuração Web do Firebase policia2027taina incorporada ao index; login depende da ativação do Google e domínio autorizado. firestore.rules bloqueia todo acesso provisoriamente até confirmar o Gmail da Tainá e publicar as regras definitivas no console. Nunca publique backups individuais no GitHub. Não substitua arquivos de André ou Jéssica.
