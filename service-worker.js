@@ -1,5 +1,5 @@
-const PREFIX='policia2027taina-', CACHE=PREFIX+'v26-t11';
-const ASSETS=['./','./index.html','./manifest.json','./icon.svg?v=t01','./icon-192.png','./icon-192.png?v=t01','./icon-512.png','./icon-512.png?v=t01','./icon-maskable-512.png','./icon-maskable-512.png?v=t01','./banner-topo-v26.webp','./banner-topo-v26.webp?v=t01','./abertura-taina.webp','./GCM.ico'];
+const PREFIX='policia2027taina-', CACHE=PREFIX+'v26-t12';
+const ASSETS=['./','./index.html','./manifest.json','./icon.svg?v=t01','./icon-192.png','./icon-192.png?v=t01','./icon-512.png','./icon-512.png?v=t01','./icon-maskable-512.png','./icon-maskable-512.png?v=t01','./banner-topo-pc.webp','./banner-topo-pc.webp?v=t12','./banner-topo-mobile.webp','./banner-topo-mobile.webp?v=t12','./abertura-taina.webp','./GCM.ico'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith(PREFIX)&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||!e.request.url.startsWith(self.registration.scope))return;e.respondWith(fetch(e.request).catch(async()=>{const c=await caches.open(CACHE);return await c.match(e.request)||(e.request.mode==='navigate'?await c.match(new URL('index.html',self.registration.scope).href):null)||Response.error()}));});

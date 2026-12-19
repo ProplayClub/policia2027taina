@@ -1,6 +1,7 @@
-POLÍCIA 2027 — TAINÁ | V26-T11 | Planejamento V002
-Substituir index.html e service-worker.js.
-100 datas exibidas, 71 sessões. Dias 01–03/01 ocultados; sem abril. Nenhum registro removido.
-BACKUP: apenas Exportar JSON e Importar JSON. Exportação integral preservada.
-Para importar referências iniciais privadas, entrar com a conta Google autorizada, aguardar sincronização e confirmar consentimento durante a importação. Não publicar JSON privado.
-Firebase, armazenamento, calendário restante, fichas, metas, identidade visual e históricos preservados.
+POLÍCIA 2027 — TAINÁ | V26-T12 | Planejamento V002
+Atualização exclusiva dos banners de cabeçalho.
+Enviar index.html, service-worker.js, banner-topo-pc.webp e banner-topo-mobile.webp ao GitHub.
+PC: 2048 × 512. Mobile: 1080 × 540, até 850 px. Imagens completas, sem recorte.
+O banner de abertura, calendário, prescrições, histórico, autenticação e Firebase da T11 foram preservados.
+O antigo banner-topo-v26.webp pode permanecer no repositório, mas não é utilizado.
+Não publicar JSON privado.
