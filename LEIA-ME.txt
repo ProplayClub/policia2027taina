@@ -1,5 +1,4 @@
-POLÍCIA 2027 — TAINÁ | V26-T05
-Base T04. Arte de abertura fornecida por André, sem alterações. Calendário 19/12/2026–31/03/2027.
-Dezembro: casa 19–23 e 26–30; descanso 24, 25 e 31. Recesso 01–03/01 (inferido da retomada em 04/01). A partir de 04/01: academia seg/ter/qui/sex, pista sábados, descanso qua/dom. Sem fichas fictícias: exercícios e metas definitivos aguardam aprovação.
-Firebase, armazenamento, cabeçalho e demais funcionalidades preservados. Não publique backups ou regras privadas no GitHub.
-Atualização da T04: substitua index.html, service-worker.js e abertura-taina.webp na raiz do repositório. LEIA-ME.txt opcional. Não altere o Firebase.
+POLÍCIA 2027 — TAINÁ | V26-T06 | ciclo físico V001
+Base T05. Atualizar index.html e service-worker.js na raiz do GitHub; pacote contém todos os arquivos públicos. Não alterar Firebase nem limpar armazenamento. Exportar backup antes e conferir login/sincronização após publicar.
+Calendário 19/12/2026–17/04/2027; 120 datas, 82 dias de atividade. Fichas H1, H2, A, B, C, D, P, sessões leves e eventos. Cargas a calibrar em branco; não há progressão automática. Volume reduzido até confirmação de recuperação; CARDIO00/PISTA00 são alternativas de tolerância. Níveis posteriores somente aprovação. Simulados condicionais não são testes automáticos. Resultados do cronômetro requerem confirmação real.
+Dados iniciais privados em arquivo separado: importar somente com consentimento e login da participante, nunca subir ao GitHub. Importação não substitui registros existentes. Confirmações de saúde não são liberação médica. Os resultados antigos ficam preservados e não viram testes válidos automaticamente.
