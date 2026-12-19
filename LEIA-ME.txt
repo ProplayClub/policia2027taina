@@ -1,6 +1,5 @@
-POLÍCIA 2027 — TAINÁ | V26-T03
-
-Base T02. Layout, calendário e armazenamento preservados. Identidade vermelha #EF4444 provisória. Abertura provisória; aguardando banner definitivo. Calendário 19/12/2026–28/03/2027; sem prescrições aprovadas. Não inclui avaliações físicas privadas.
-
-Publicar todos os arquivos deste pacote na raiz do repositório policia2027taina, branch main. Ativar GitHub Pages em Settings > Pages > Deploy from a branch > main > / (root).
-Firebase Web policia2027taina integrado. Regras definitivas já publicadas no console conforme confirmação de André; cópia privada entregue separadamente, NÃO subir ao GitHub. Testar login com a conta autorizada e sincronização de leitura e gravação entre dispositivos. Não enviar backups individuais ao GitHub. Não alterar os projetos de André ou Jéssica.
+POLÍCIA 2027 — TAINÁ | V26-T05
+Base T04. Arte de abertura fornecida por André, sem alterações. Calendário 19/12/2026–31/03/2027.
+Dezembro: casa 19–23 e 26–30; descanso 24, 25 e 31. Recesso 01–03/01 (inferido da retomada em 04/01). A partir de 04/01: academia seg/ter/qui/sex, pista sábados, descanso qua/dom. Sem fichas fictícias: exercícios e metas definitivos aguardam aprovação.
+Firebase, armazenamento, cabeçalho e demais funcionalidades preservados. Não publique backups ou regras privadas no GitHub.
+Atualização da T04: substitua index.html, service-worker.js e abertura-taina.webp na raiz do repositório. LEIA-ME.txt opcional. Não altere o Firebase.
