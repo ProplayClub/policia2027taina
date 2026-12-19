@@ -1,4 +1,4 @@
-const PREFIX='policia2027taina-', CACHE=PREFIX+'v26-t09';
+const PREFIX='policia2027taina-', CACHE=PREFIX+'v26-t10';
 const ASSETS=['./','./index.html','./manifest.json','./icon.svg?v=t01','./icon-192.png','./icon-192.png?v=t01','./icon-512.png','./icon-512.png?v=t01','./icon-maskable-512.png','./icon-maskable-512.png?v=t01','./banner-topo-v26.webp','./banner-topo-v26.webp?v=t01','./abertura-taina.webp','./GCM.ico'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith(PREFIX)&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
