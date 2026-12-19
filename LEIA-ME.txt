@@ -1,4 +1,9 @@
-POLÍCIA 2027 — TAINÁ | V26-T06 | ciclo físico V001
-Base T05. Atualizar index.html e service-worker.js na raiz do GitHub; pacote contém todos os arquivos públicos. Não alterar Firebase nem limpar armazenamento. Exportar backup antes e conferir login/sincronização após publicar.
-Calendário 19/12/2026–17/04/2027; 120 datas, 82 dias de atividade. Fichas H1, H2, A, B, C, D, P, sessões leves e eventos. Cargas a calibrar em branco; não há progressão automática. Volume reduzido até confirmação de recuperação; CARDIO00/PISTA00 são alternativas de tolerância. Níveis posteriores somente aprovação. Simulados condicionais não são testes automáticos. Resultados do cronômetro requerem confirmação real.
-Dados iniciais privados em arquivo separado: importar somente com consentimento e login da participante, nunca subir ao GitHub. Importação não substitui registros existentes. Confirmações de saúde não são liberação médica. Os resultados antigos ficam preservados e não viram testes válidos automaticamente.
+POLÍCIA 2027 — TAINÁ | V26-T07
+Atualização visual e calendário de dezembro.
+Substituir index.html e service-worker.js no GitHub. Demais arquivos preservados.
+19 e 26/12: TREINO PISTA (corrida avulsa, protocolo pendente).
+21,23,28,30/12: TREINO CASA, sem caminhada final.
+20,22,27,29/12: sem ficha, aguardando prescrição.
+Registros históricos, Firebase e chaves de armazenamento preservados.
+Testes e gráficos em Evolução; saúde/consentimento em Backup.
+Não publicar dados privados.
