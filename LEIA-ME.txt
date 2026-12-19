@@ -1,6 +1,5 @@
-POLÍCIA 2027 — TAINÁ | V26-T08
+POLÍCIA 2027 — TAINÁ | V26-T09 | Planejamento V002
 Substituir index.html e service-worker.js.
-Calendário visível até 31/03/2027. Abril suspenso; registros existentes não excluídos.
-Pista de dezembro com cronômetro direto na ficha, sem protocolo inventado.
-Cartões de exercícios e progresso em vermelho. Gestão de sessão e detalhes complementares em Backup; nenhuma alteração automática de prescrições.
-Firebase e dados históricos preservados. Não publicar dados privados.
+103 datas (19/12 a 31/03), 71 sessões. Sem programação em abril.
+Treinos CASA A/B sem cardio. Pista com cronômetro direto. PISTA00 mantido até revisão aprovada; PISTA01 é alvo posterior. EST00 é alternativa para ajuste aprovado. Cargas a aferir, duas séries até nova aprovação.
+Históricos, Firebase, chaves de armazenamento, metas, banners e identidade visual preservados. Não publicar dados privados.
